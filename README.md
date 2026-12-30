@@ -3,7 +3,10 @@
 A smart capsule wardrobe for Android. Describe the occasion in one sentence and SHAFFÈ puts together outfits from the clothes you already own,
 for the weather, the dress code and your colouring. Every suggestion says why. Menswear first.
 
-**Open beta.** It works, it is free, and it will still have bugs. The app speaks Polish for now, an English version is next.
+It also shows what your wardrobe is missing: which single purchase would do the most, how many new outfits it adds and what to ask for in the shop. No shops, no prices,
+no links. Ice grips, a power bank or a camera can go in too, and the app reminds you when to take them.
+
+**Open beta.** It works, it is free, and it will still have bugs. The app speaks English and Polish.
 
 - **Download:** [SHAFFE.apk](https://github.com/caspar-11-code/shaffe/releases/latest/download/SHAFFE.apk) (Android 8.0 or newer), or see [all versions](https://github.com/caspar-11-code/shaffe/releases)
 - **See it first:** [gamestheory.org/shaffe/en](https://gamestheory.org/shaffe/en/)
@@ -17,10 +20,10 @@ for the weather, the dress code and your colouring. Every suggestion says why. M
 4. If **Google Play Protect** warns about an unknown app, tap **More details → Install anyway**.
 
 Install a new version over the old one: the app does not update itself. Do not uninstall first: uninstalling removes your wardrobe from the phone, together with
-the automatic copies. If you have to, save a file first: **Ustawienia → Kopia zapasowa → Eksportuj kopię**.
+the automatic copies. If you have to, save a file first: **Settings → Backup → Export a backup**.
 
 ## Feedback
-In the app: **Ustawienia → O aplikacji → Wyślij uwagi**, or [on the website](https://gamestheory.org/shaffe/en/#kontakt).
+In the app: **Settings → About → Send feedback**, or [on the website](https://gamestheory.org/shaffe/en/#kontakt).
 
 ---
 
@@ -29,7 +32,10 @@ In the app: **Ustawienia → O aplikacji → Wyślij uwagi**, or [on the website
 Szafa kapsułowa na Androida. Opisujesz okazję jednym zdaniem, a SHAFFÈ dobiera komplety z ubrań, które już masz: pod pogodę, dress code i Twój typ urody.
 Każda propozycja ma uzasadnienie. Na start dla mężczyzn.
 
-**Otwarta beta.** Działa, jest bezpłatna i trafią się w niej błędy.
+Pokazuje też, czego w szafie brakuje: jaki jeden zakup najwięcej zmieni, ile nowych zestawów da i co powiedzieć w sklepie. Bez sklepów, cen i linków.
+Dodasz do niej także raczki na lód, powerbank czy kamerę, a aplikacja przypomni, kiedy je zabrać.
+
+**Otwarta beta.** Działa, jest bezpłatna i trafią się w niej błędy. Aplikacja mówi po polsku i po angielsku.
 
 - **Pobierz:** [SHAFFE.apk](https://github.com/caspar-11-code/shaffe/releases/latest/download/SHAFFE.apk) (Android 8.0 lub nowszy) albo zobacz [wszystkie wersje](https://github.com/caspar-11-code/shaffe/releases)
 - **Najpierw zobacz:** [gamestheory.org/shaffe](https://gamestheory.org/shaffe/)
