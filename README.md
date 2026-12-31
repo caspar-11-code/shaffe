@@ -11,7 +11,7 @@ the cut and the colour. No shops, no prices, no links. Ice grips, a power bank o
 - **Download:** [SHAFFE.apk](https://github.com/caspar-11-code/shaffe/releases/latest/download/SHAFFE.apk) (Android 8.0 or newer), or see [all versions](https://github.com/caspar-11-code/shaffe/releases)
 - **See it first:** [gamestheory.org/shaffe/en](https://gamestheory.org/shaffe/en/)
 - **Privacy:** no account, no ads, no tracking. Photos and wardrobe stay on the phone. The internet is used only for the weather forecast
-  and to look up a place by name. Dictation is done by your phone's own speech service.
+  and to look up a place by name. The app checks where you are only when you tap the location icon, and an approximate position is enough. Dictation is done by your phone's own speech service.
 
 ## How to install (outside Google Play)
 1. Open the downloaded `SHAFFE.apk` (from the notification or the Downloads folder).
@@ -41,7 +41,7 @@ Dodasz do niej także raczki na lód, powerbank czy kamerę, a aplikacja przypom
 - **Pobierz:** [SHAFFE.apk](https://github.com/caspar-11-code/shaffe/releases/latest/download/SHAFFE.apk) (Android 8.0 lub nowszy) albo zobacz [wszystkie wersje](https://github.com/caspar-11-code/shaffe/releases)
 - **Najpierw zobacz:** [gamestheory.org/shaffe](https://gamestheory.org/shaffe/)
 - **Prywatność:** bez konta, reklam i śledzenia. Zdjęcia i szafa zostają na telefonie. Internet służy tylko do prognozy pogody
-  i wyszukania miejsca po nazwie. Dyktowanie obsługuje usługa mowy Twojego telefonu.
+  i wyszukania miejsca po nazwie. Gdzie jesteś, aplikacja sprawdza dopiero po stuknięciu ikony lokalizacji i wystarcza jej położenie przybliżone. Dyktowanie obsługuje usługa mowy Twojego telefonu.
 
 ## Instalacja (spoza Sklepu Play)
 1. Otwórz pobrany plik `SHAFFE.apk` (z powiadomienia albo z folderu Pobrane).
