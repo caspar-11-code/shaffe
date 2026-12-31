@@ -3,8 +3,8 @@
 A smart capsule wardrobe for Android. Describe the occasion in one sentence and SHAFFÈ puts together outfits from the clothes you already own,
 for the weather, the dress code and your colouring. Every suggestion says why. Menswear first.
 
-It also shows what your wardrobe is missing: which single purchase would do the most, how many new outfits it adds and what to ask for in the shop. No shops, no prices,
-no links. Ice grips, a power bank or a camera can go in too, and the app reminds you when to take them.
+It also shows what your wardrobe is missing: which single purchase would do the most, how many new outfits it adds, and what to look for in the shop: the fabric, the label,
+the cut and the colour. No shops, no prices, no links. Ice grips, a power bank or a camera can go in too, and the app reminds you when to take them.
 
 **Open beta.** It works, it is free, and it will still have bugs. The app speaks English and Polish.
 
@@ -32,7 +32,8 @@ In the app: **Settings → About → Send feedback**, or [on the website](https:
 Szafa kapsułowa na Androida. Opisujesz okazję jednym zdaniem, a SHAFFÈ dobiera komplety z ubrań, które już masz: pod pogodę, dress code i Twój typ urody.
 Każda propozycja ma uzasadnienie. Na start dla mężczyzn.
 
-Pokazuje też, czego w szafie brakuje: jaki jeden zakup najwięcej zmieni, ile nowych zestawów da i co powiedzieć w sklepie. Bez sklepów, cen i linków.
+Pokazuje też, czego w szafie brakuje: jaki jeden zakup najwięcej zmieni, ile nowych zestawów da i czego szukać w sklepie: materiał, metka, krój i kolor.
+Bez sklepów, cen i linków.
 Dodasz do niej także raczki na lód, powerbank czy kamerę, a aplikacja przypomni, kiedy je zabrać.
 
 **Otwarta beta.** Działa, jest bezpłatna i trafią się w niej błędy. Aplikacja mówi po polsku i po angielsku.
