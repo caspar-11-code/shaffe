@@ -1,0 +1,23 @@
+# Adds the app file to a release draft. The draft is created and published by hand, so the release belongs to the account that made it.
+name: release files
+on:
+  push:
+    branches: [wydanie]
+permissions:
+  contents: write
+jobs:
+  files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the file against its checksum
+        run: sha256sum --check --strict SHAFFE.apk.sha256
+      - name: Add the files to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="$(tr -d '[:space:]' < VERSION)"
+          case "$VERSION" in ''|*[!0-9.]*) echo "Bad version"; exit 1;; esac
+          DRAFT="$(gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" || { echo "No draft v$VERSION yet"; exit 1; }
+          [ "$DRAFT" = true ] || { echo "v$VERSION is already published, its files stay as they are"; exit 1; }
+          gh release upload "v$VERSION" SHAFFE.apk SHAFFE.apk.sha256 --repo "$GITHUB_REPOSITORY" --clobber
